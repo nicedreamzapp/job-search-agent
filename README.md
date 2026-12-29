@@ -234,3 +234,15 @@ Built on public job-board APIs and Apple's MLX. Full list in [`CREDITS.md`](CRED
 MIT
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/job-search-agent/da67a2fdffe5d51ddb1c536c6ff22164296a1938/assets/readme/s05-rule.svg" width="100%" alt="">
+
+<!-- ND-MORE:START -->
+
+---
+
+### More from Nice Dreamz LLC
+
+This project is one of many open source tools, apps and hardware builds from Nice Dreamz LLC.
+
+**[See every project and app →](https://nicedreamzwholesale.com/software/)** · [Local AI models](https://nicedreamzwholesale.com/software/local-ai-models/) · [Work with me](https://nicedreamzwholesale.com/software/work-with-me/) · [claude-code-local](https://github.com/nicedreamzapp/claude-code-local)
+
+<!-- ND-MORE:END -->
